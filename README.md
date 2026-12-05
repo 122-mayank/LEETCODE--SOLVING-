@@ -186,6 +186,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [2243-calculate-digit-sum-of-a-string](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -348,6 +349,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [3498-reverse-degree-of-a-string](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3498-reverse-degree-of-a-string) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
 |  |
 | ------- |
@@ -409,6 +411,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [1021-remove-outermost-parentheses](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/1021-remove-outermost-parentheses) |
 | [0020-valid-parentheses](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/0020-valid-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
