@@ -113,6 +113,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3693-climbing-stairs-ii](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3693-climbing-stairs-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Math
 |  |
 | ------- |
@@ -187,6 +188,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -365,6 +367,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [0011-container-with-most-water](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/0011-container-with-most-water) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Trie
 |  |
 | ------- |
