@@ -74,6 +74,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [1352-product-of-the-last-k-numbers](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/1352-product-of-the-last-k-numbers) |
 | [3934-smallest-unique-subarray](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [2256-minimum-average-difference](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2256-minimum-average-difference) |
 ## Binary Search
 |  |
 | ------- |
@@ -325,6 +326,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [0528-random-pick-with-weight](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/0528-random-pick-with-weight) |
 | [3364-minimum-positive-sum-subarray](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3364-minimum-positive-sum-subarray) |
 | [1352-product-of-the-last-k-numbers](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/1352-product-of-the-last-k-numbers) |
+| [2256-minimum-average-difference](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2256-minimum-average-difference) |
 ## Bit Manipulation
 |  |
 | ------- |
