@@ -76,6 +76,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [2256-minimum-average-difference](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2301-match-substring-after-replacement) |
+| [2295-replace-elements-in-an-array](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2295-replace-elements-in-an-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -284,6 +285,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [2747-count-zero-request-servers](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2747-count-zero-request-servers) |
 | [3934-smallest-unique-subarray](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3934-smallest-unique-subarray) |
 | [2301-match-substring-after-replacement](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2301-match-substring-after-replacement) |
+| [2295-replace-elements-in-an-array](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2295-replace-elements-in-an-array) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -357,6 +359,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [2243-calculate-digit-sum-of-a-string](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [2295-replace-elements-in-an-array](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2295-replace-elements-in-an-array) |
 ## Greedy
 |  |
 | ------- |
