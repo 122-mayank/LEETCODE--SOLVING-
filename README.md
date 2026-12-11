@@ -193,6 +193,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [3561-resulting-string-after-adjacent-removals](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2301-match-substring-after-replacement) |
+| [3983-subsequence-after-one-replacement](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3983-subsequence-after-one-replacement) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -297,6 +298,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [0350-intersection-of-two-arrays-ii](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0283-move-zeroes](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/0283-move-zeroes) |
 | [0011-container-with-most-water](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/0011-container-with-most-water) |
+| [3983-subsequence-after-one-replacement](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3983-subsequence-after-one-replacement) |
 ## Tree
 |  |
 | ------- |
