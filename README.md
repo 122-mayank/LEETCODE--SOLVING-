@@ -197,6 +197,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2301-match-substring-after-replacement) |
 | [3983-subsequence-after-one-replacement](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3983-subsequence-after-one-replacement) |
+| [1844-replace-all-digits-with-characters](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/1844-replace-all-digits-with-characters) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
