@@ -120,6 +120,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [0338-counting-bits](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/0338-counting-bits) |
 ## Math
 |  |
 | ------- |
@@ -348,6 +349,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [0268-missing-number](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/0268-missing-number) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [0338-counting-bits](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/0338-counting-bits) |
 ## Union-Find
 |  |
 | ------- |
