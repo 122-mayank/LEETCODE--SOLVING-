@@ -79,6 +79,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [2295-replace-elements-in-an-array](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -201,6 +202,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [2301-match-substring-after-replacement](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2301-match-substring-after-replacement) |
 | [3983-subsequence-after-one-replacement](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3983-subsequence-after-one-replacement) |
 | [1844-replace-all-digits-with-characters](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -306,6 +308,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [0283-move-zeroes](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/0283-move-zeroes) |
 | [0011-container-with-most-water](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/0011-container-with-most-water) |
 | [3983-subsequence-after-one-replacement](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3983-subsequence-after-one-replacement) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Tree
 |  |
 | ------- |
