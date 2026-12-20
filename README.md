@@ -80,6 +80,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2104-sum-of-subarray-ranges) |
 ## Binary Search
 |  |
 | ------- |
@@ -437,6 +438,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [0020-valid-parentheses](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/0020-valid-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [2104-sum-of-subarray-ranges](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -476,4 +478,8 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2301-match-substring-after-replacement) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
