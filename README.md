@@ -123,6 +123,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [0338-counting-bits](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/0338-counting-bits) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Math
 |  |
 | ------- |
@@ -204,6 +205,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [3983-subsequence-after-one-replacement](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3983-subsequence-after-one-replacement) |
 | [1844-replace-all-digits-with-characters](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
