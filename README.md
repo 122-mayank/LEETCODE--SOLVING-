@@ -167,6 +167,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [2567-minimum-score-by-changing-two-elements](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [0295-find-median-from-data-stream](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/0295-find-median-from-data-stream) |
 ## String
 |  |
 | ------- |
@@ -221,6 +222,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [1882-process-tasks-using-servers](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/1882-process-tasks-using-servers) |
+| [0295-find-median-from-data-stream](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/0295-find-median-from-data-stream) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -316,6 +318,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [0011-container-with-most-water](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/0011-container-with-most-water) |
 | [3983-subsequence-after-one-replacement](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3983-subsequence-after-one-replacement) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [0295-find-median-from-data-stream](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/0295-find-median-from-data-stream) |
 ## Tree
 |  |
 | ------- |
@@ -465,10 +468,12 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/1352-product-of-the-last-k-numbers) |
+| [0295-find-median-from-data-stream](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/0295-find-median-from-data-stream) |
 ## Data Stream
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/1352-product-of-the-last-k-numbers) |
+| [0295-find-median-from-data-stream](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/0295-find-median-from-data-stream) |
 ## Rolling Hash
 |  |
 | ------- |
