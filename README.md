@@ -81,6 +81,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2104-sum-of-subarray-ranges) |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/1962-remove-stones-to-minimize-the-total) |
 ## Binary Search
 |  |
 | ------- |
@@ -225,6 +226,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [1882-process-tasks-using-servers](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/1882-process-tasks-using-servers) |
 | [0295-find-median-from-data-stream](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/0295-find-median-from-data-stream) |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/1962-remove-stones-to-minimize-the-total) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -404,6 +406,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/1962-remove-stones-to-minimize-the-total) |
 ## Trie
 |  |
 | ------- |
