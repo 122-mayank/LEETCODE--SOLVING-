@@ -124,6 +124,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [0338-counting-bits](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/0338-counting-bits) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2262-total-appeal-of-a-string) |
 ## Math
 |  |
 | ------- |
@@ -209,6 +210,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [2262-total-appeal-of-a-string](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2262-total-appeal-of-a-string) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -305,6 +307,7 @@ I am regularly updating it as I solve new problems to improve my problem-solving
 | [2301-match-substring-after-replacement](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2301-match-substring-after-replacement) |
 | [2295-replace-elements-in-an-array](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [2262-total-appeal-of-a-string](https://github.com/122-mayank/LEETCODE--SOLVING-/tree/master/2262-total-appeal-of-a-string) |
 ## Divide and Conquer
 |  |
 | ------- |
